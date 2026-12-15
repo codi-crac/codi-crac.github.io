@@ -13,17 +13,25 @@ window.SITE_DATA = {
   contactEmail: "codi-crac-workshop@googlegroups.com",
   githubUrl: "https://github.com/codi-crac",
   latest: {
-    title: "CODI–CRAC 2026",
-    kicker: "The 2nd joint workshop",
-    venue: "ACL 2026",
-    date: "July 3, 2026",
-    location: "San Diego, California, USA",
-    url: "https://sites.google.com/view/codi-crac2026/",
-    sharedTasks: [
-      { label: "CRAC 2026 Shared Task", url: "https://ufal.mff.cuni.cz/corefud/crac26" }
-    ]
+    title: "CODI–CRAC 2027",
+    kicker: "The 3rd joint workshop",
+    venue: "To be announced",
+    date: "To be announced",
+    location: "To be announced",
+    url: "https://codi-crac.github.io/2027/",
+    sharedTasks: []
   },
   pastWorkshops: [
+    {
+      year: "2026",
+      title: "The 2nd Joint CODI–CRAC Workshop",
+      venue: "ACL 2026",
+      location: "San Diego, California, USA",
+      url: "https://sites.google.com/view/codi-crac2026/",
+      sharedTasks: [
+        { label: "CRAC Shared Task", url: "https://ufal.mff.cuni.cz/corefud/crac26" }
+      ]
+    },
     {
       year: "2025",
       title: "The 1st Joint CODI–CRAC Workshop",
