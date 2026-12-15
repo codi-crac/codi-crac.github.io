@@ -6,6 +6,26 @@ A dependency-free static website ready for GitHub Pages.
 
 Edit `site-data.js`. It contains the workshop name, introduction, latest edition, past editions, shared-task links, contact email, and GitHub URL. The HTML and CSS normally do not need to be changed.
 
+### Edit the 2027 workshop page
+
+The 2027 page uses Jekyll and Markdown, following the same maintenance pattern as the CHOMPS workshop site.
+
+- Edit `2027/index.md` for all visible content: news, overview, call for papers, dates, submission instructions, speakers, shared tasks, organizers, and contact details.
+- The short YAML block at the top controls the title, venue, date, and location in the page banner.
+- `_layouts/workshop.html` contains the shared page frame and navigation. It normally does not need editing.
+- `2027/styles.css` contains the visual styling. It normally does not need editing.
+
+Markdown example:
+
+```markdown
+## New section
+
+- A list item
+- Another list item
+
+[Submission site](https://example.com)
+```
+
 ## Preview locally
 
 ```bash

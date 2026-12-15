@@ -1,0 +1,9 @@
+title: CODI–CRAC Workshops
+description: Joint workshop series on discourse, context, reference, anaphora, and coreference.
+url: https://codi-crac.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+exclude:
+  - README.md
