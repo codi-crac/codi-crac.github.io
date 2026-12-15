@@ -104,6 +104,15 @@ dt { color: #aac0b8; font-size: .82rem; font-weight: 600; text-transform: upperc
 dd { margin: 0; font-weight: 600; }
 .button.on-dark { color: var(--green); background: var(--lime); }
 .text-link { color: var(--white); font-weight: 700; text-underline-offset: 5px; }
+.task-links { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.task-button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 50px; padding: 0 17px; color: var(--white);
+  border: 1px solid #6f9187; border-radius: 5px;
+  font-size: .88rem; font-weight: 700; text-decoration: none;
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
+}
+.task-button:hover { transform: translateY(-2px); background: #245c4b; border-color: #9ab8ae; }
 .hidden { display: none; }
 
 .past-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 58px; }

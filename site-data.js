@@ -19,7 +19,10 @@ window.SITE_DATA = {
     date: "To be announced",
     location: "To be announced",
     url: "https://codi-crac.github.io/2027/",
-    sharedTasks: []
+    sharedTasks: [
+      { label: "DISRPT Shared Task", url: "https://github.com/disrpt" },
+      { label: "CRAC Shared Task", url: "https://ufal.mff.cuni.cz/corefud/shared-task/2027" }
+    ]
   },
   pastWorkshops: [
     {

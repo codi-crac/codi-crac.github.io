@@ -32,11 +32,14 @@ setText("latest-date", data.latest.date);
 setText("latest-location", data.latest.location);
 setLink("latest-button", data.latest.url);
 setLink("latest-site-link", data.latest.url);
-if (data.latest.sharedTasks?.length) {
-  setLink("latest-task-link", data.latest.sharedTasks[0].url);
-  setText("latest-task-link", `${data.latest.sharedTasks[0].label} ↗`);
-  document.getElementById("latest-task-link").classList.remove("hidden");
-}
+const latestTaskLinks = document.getElementById("latest-task-links");
+(data.latest.sharedTasks || []).forEach((sharedTask) => {
+  const task = document.createElement("a");
+  task.className = "task-button";
+  task.href = sharedTask.url;
+  task.textContent = `${sharedTask.label} ↗`;
+  latestTaskLinks.append(task);
+});
 
 const list = document.getElementById("workshop-list");
 data.pastWorkshops.forEach((workshop) => {
