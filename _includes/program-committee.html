@@ -1,0 +1,9 @@
+{% if page.program_committee and page.program_committee.size > 0 %}
+  <div class="committee-grid">
+    {% for member in page.program_committee %}
+      <p class="committee-member"><strong>{{ member.name }}</strong><span>{{ member.affiliation }}</span></p>
+    {% endfor %}
+  </div>
+{% else %}
+  <p class="section-placeholder">To be announced.</p>
+{% endif %}

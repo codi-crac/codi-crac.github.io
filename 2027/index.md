@@ -7,6 +7,7 @@ subtitle: "Computational Approaches to Discourse, Context and Document-Level Inf
 venue: "ACL"
 date: "To be announced"
 location: "Kyoto, Japan"
+program_committee: []
 organizers:
   - name: "Maciej Ogrodniczuk"
     affiliation: "Polish Academy of Sciences"
@@ -109,9 +110,29 @@ To be announced.
 - [CRAC Shared Task on Multilingual Coreference Resolution](https://ufal.mff.cuni.cz/corefud/shared-task/2027)
 
 
+## Schedule
+
+To be announced.
+
+
+## Program Committee
+
+{% include program-committee.html %}
+
+
 ## Organizers
 
 {% include organizers.html %}
+
+
+## Sponsor
+
+<div class="sponsor-card">
+  <a class="sponsor-logo-link" href="https://www.h-its.org/" aria-label="Visit the Heidelberg Institute for Theoretical Studies website">
+    <img src="{{ '/assets/sponsors/hits-logo.png' | relative_url }}" alt="Heidelberg Institute for Theoretical Studies (HITS)" />
+  </a>
+  <p>Sponsor <a href="https://www.h-its.org/">Heidelberg Institute for Theoretical Studies (HITS)</a>, for supporting the Student D&amp;I Grant.</p>
+</div>
 
 ## Contact
 

@@ -62,6 +62,15 @@ nav a:hover { color: white; }
 .organizer-card p { margin: 0 auto 9px; color: var(--muted); font-size: .76rem; line-height: 1.45; }
 .organizer-link { font-size: .76rem; font-weight: 700; text-decoration: none; }
 .organizer-link:hover { text-decoration: underline; }
+.section-placeholder { color: var(--muted); font-style: italic; }
+.committee-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 36px; }
+.committee-member { display: grid; grid-template-columns: minmax(150px, .75fr) 1fr; gap: 14px; margin: 0; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: .88rem; line-height: 1.45; }
+.committee-member span { color: var(--muted); }
+.sponsor-card { display: grid; grid-template-columns: 280px minmax(0, 1fr); align-items: center; gap: 42px; margin-top: 28px; padding: 28px 32px; border: 1px solid var(--line); border-radius: 8px; background: white; }
+.sponsor-logo-link { display: block; }
+.sponsor-logo-link img { display: block; width: 100%; height: auto; }
+.sponsor-card p { margin: 0; color: var(--muted); }
+.sponsor-card p a { color: var(--blue); font-weight: 700; }
 footer { display: flex; align-items: center; justify-content: space-between; gap: 30px; min-height: 115px; padding: 25px max(24px, calc((100vw - 980px) / 2)); color: #b8c7ce; background: var(--navy-dark); }
 footer p { margin: 0; font-size: .78rem; }
 footer p a { color: #dce8ed; }
@@ -74,6 +83,9 @@ footer p a { color: #dce8ed; }
 }
 @media (max-width: 680px) {
   .organizer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 24px; }
+  .committee-grid { grid-template-columns: 1fr; }
+  .sponsor-card { grid-template-columns: 1fr; gap: 24px; }
+  .sponsor-logo-link { max-width: 300px; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
@@ -84,6 +96,7 @@ footer p a { color: #dce8ed; }
   .content table, .content thead, .content tbody, .content tr, .content th, .content td { display: block; }
   .content th { display: none; }
   .content td { padding-inline: 0; }
+  .committee-member { grid-template-columns: 1fr; gap: 2px; }
   footer { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 380px) {
