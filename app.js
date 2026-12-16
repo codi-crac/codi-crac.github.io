@@ -58,16 +58,13 @@ data.pastWorkshops.forEach((workshopGroup) => {
     event.className = "workshop-event";
 
     const info = document.createElement("div");
-    const series = document.createElement("p");
-    series.className = "workshop-series";
-    series.textContent = workshop.series || "Workshop";
     const name = document.createElement("p");
     name.className = "workshop-name";
     name.textContent = workshop.title;
     const meta = document.createElement("p");
     meta.className = "workshop-meta";
     meta.textContent = [workshop.venue, workshop.location].filter(Boolean).join(" · ");
-    info.append(series, name, meta);
+    info.append(name, meta);
 
     const links = document.createElement("div");
     links.className = "row-links";

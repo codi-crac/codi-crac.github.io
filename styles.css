@@ -129,7 +129,6 @@ dd { margin: 0; font-weight: 600; }
 .workshop-events { min-width: 0; }
 .workshop-event { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 30px; min-height: 130px; padding: 25px 0; }
 .workshop-event + .workshop-event { border-top: 1px dashed var(--line); }
-.workshop-series { display: inline-block; margin: 0 0 7px; padding: 3px 8px; color: var(--green); background: #e6eee9; border-radius: 999px; font-size: .64rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .workshop-name { margin: 0 0 8px; font-size: 1.12rem; font-weight: 700; }
 .workshop-meta { margin: 0; color: var(--muted); font-size: .9rem; }
 .row-links { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
