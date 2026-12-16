@@ -109,7 +109,7 @@ window.SITE_DATA = {
       events: [
         {
           series: "CODI",
-          title: "The 3rd Workshop on Computational Approaches to Discourse",
+          title: "The 3rd CODI Workshop",
           venue: "COLING 2022",
           location: "Hybrid",
           url: "https://sites.google.com/view/codi-2022",
@@ -130,7 +130,7 @@ window.SITE_DATA = {
       events: [
         {
           series: "CODI",
-          title: "The 2nd Workshop on Computational Approaches to Discourse",
+          title: "The 2nd CODI Workshop",
           venue: "EMNLP 2021",
           location: "Hybrid",
           url: "https://sites.google.com/view/codi-2021",
@@ -151,7 +151,7 @@ window.SITE_DATA = {
       events: [
         {
           series: "CODI",
-          title: "The 1st Workshop on Computational Approaches to Discourse",
+          title: "The 1st CODI Workshop",
           venue: "EMNLP 2020",
           location: "Virtual",
           url: "https://codi-workshop.github.io/",
