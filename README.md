@@ -8,7 +8,7 @@ Edit `site-data.js`. It contains the workshop name, introduction, latest edition
 
 ### Edit the 2027 workshop page
 
-The 2027 page uses Jekyll and Markdown, following the same maintenance pattern as the CHOMPS workshop site.
+The 2027 page uses Jekyll and Markdown, following the same maintenance pattern as the [Neurips](https://neurips2022-enlsp.github.io/) workshop site.
 
 - Edit `2027/index.md` for all visible content: news, overview, call for papers, dates, submission instructions, speakers, shared tasks, organizers, and contact details.
 - The short YAML block at the top controls the title, venue, date, and location in the page banner.
