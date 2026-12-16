@@ -15,9 +15,9 @@ window.SITE_DATA = {
   latest: {
     title: "CODI–CRAC 2027",
     kicker: "The 3rd joint workshop",
-    venue: "To be announced",
+    venue: "ACL 2027",
     date: "To be announced",
-    location: "To be announced",
+    location: "Kyoto, Japan",
     url: "https://codi-crac.github.io/2027/",
     sharedTasks: [
       { label: "DISRPT Shared Task", url: "https://github.com/disrpt" },
