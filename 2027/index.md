@@ -76,7 +76,3 @@ To be announced.
 
 For workshop questions and announcements, contact the organizing committee at [codi-crac-workshop@googlegroups.com](mailto:codi-crac-workshop@googlegroups.com).
 
-## Previous Editions
-
-- [CODI–CRAC 2026](https://sites.google.com/view/codi-crac2026/) — ACL 2026, San Diego
-- [CODI–CRAC 2025](https://sites.google.com/view/codi-crac2025/) — EMNLP 2025, Suzhou
