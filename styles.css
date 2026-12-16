@@ -119,17 +119,20 @@ dd { margin: 0; font-weight: 600; }
 .past-heading > p { max-width: 390px; margin: 0; color: var(--muted); line-height: 1.7; }
 .workshop-row {
   display: grid;
-  grid-template-columns: 110px minmax(0, 1fr) auto;
-  align-items: center;
+  grid-template-columns: 110px minmax(0, 1fr);
+  align-items: start;
   gap: 35px;
-  min-height: 130px;
   border-top: 1px solid var(--line);
 }
 .workshop-row:last-child { border-bottom: 1px solid var(--line); }
-.workshop-year { font-family: "Newsreader", serif; font-size: 2rem; }
+.workshop-year { position: sticky; top: 84px; padding: 31px 0; font-family: "Newsreader", serif; font-size: 2rem; }
+.workshop-events { min-width: 0; }
+.workshop-event { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 30px; min-height: 130px; padding: 25px 0; }
+.workshop-event + .workshop-event { border-top: 1px dashed var(--line); }
+.workshop-series { display: inline-block; margin: 0 0 7px; padding: 3px 8px; color: var(--green); background: #e6eee9; border-radius: 999px; font-size: .64rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .workshop-name { margin: 0 0 8px; font-size: 1.12rem; font-weight: 700; }
 .workshop-meta { margin: 0; color: var(--muted); font-size: .9rem; }
-.row-links { display: flex; gap: 10px; }
+.row-links { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
 .row-links a { padding: 9px 13px; border: 1px solid #b9beb8; border-radius: 4px; font-size: .82rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .row-links a:hover { color: white; background: var(--green); border-color: var(--green); }
 
@@ -160,7 +163,10 @@ footer p { color: #9eb0a9; }
   .about-copy, .latest-details { padding-top: 0; }
   .past-heading { align-items: start; flex-direction: column; }
   .workshop-row { grid-template-columns: 80px 1fr; gap: 20px; padding: 25px 0; }
-  .row-links { grid-column: 2; }
+  .workshop-year { position: static; padding: 0; }
+  .workshop-event { grid-template-columns: 1fr; gap: 16px; padding: 0 0 26px; }
+  .workshop-event + .workshop-event { padding-top: 26px; }
+  .row-links { justify-content: flex-start; }
 }
 
 @media (max-width: 520px) {
@@ -170,7 +176,6 @@ footer p { color: #9eb0a9; }
   .section { padding-top: 80px; padding-bottom: 80px; }
   dl div { grid-template-columns: 1fr; gap: 5px; }
   .workshop-row { grid-template-columns: 1fr; }
-  .row-links { grid-column: 1; flex-wrap: wrap; }
   footer { grid-template-columns: 1fr; }
   .footer-sponsor { align-items: flex-start; flex-direction: column; }
   .copyright { margin-top: 25px; }

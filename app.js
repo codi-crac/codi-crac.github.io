@@ -42,36 +42,50 @@ const latestTaskLinks = document.getElementById("latest-task-links");
 });
 
 const list = document.getElementById("workshop-list");
-data.pastWorkshops.forEach((workshop) => {
+data.pastWorkshops.forEach((workshopGroup) => {
   const row = document.createElement("article");
   row.className = "workshop-row";
 
   const year = document.createElement("div");
   year.className = "workshop-year";
-  year.textContent = workshop.year;
+  year.textContent = workshopGroup.year;
 
-  const info = document.createElement("div");
-  const name = document.createElement("p");
-  name.className = "workshop-name";
-  name.textContent = workshop.title;
-  const meta = document.createElement("p");
-  meta.className = "workshop-meta";
-  meta.textContent = [workshop.venue, workshop.location].filter(Boolean).join(" · ");
-  info.append(name, meta);
+  const events = document.createElement("div");
+  events.className = "workshop-events";
 
-  const links = document.createElement("div");
-  links.className = "row-links";
-  const site = document.createElement("a");
-  site.href = workshop.url;
-  site.textContent = "Workshop ↗";
-  links.append(site);
-  (workshop.sharedTasks || []).forEach((sharedTask) => {
-    const task = document.createElement("a");
-    task.href = sharedTask.url;
-    task.textContent = `${sharedTask.label} ↗`;
-    links.append(task);
+  (workshopGroup.events || [workshopGroup]).forEach((workshop) => {
+    const event = document.createElement("section");
+    event.className = "workshop-event";
+
+    const info = document.createElement("div");
+    const series = document.createElement("p");
+    series.className = "workshop-series";
+    series.textContent = workshop.series || "Workshop";
+    const name = document.createElement("p");
+    name.className = "workshop-name";
+    name.textContent = workshop.title;
+    const meta = document.createElement("p");
+    meta.className = "workshop-meta";
+    meta.textContent = [workshop.venue, workshop.location].filter(Boolean).join(" · ");
+    info.append(series, name, meta);
+
+    const links = document.createElement("div");
+    links.className = "row-links";
+    const site = document.createElement("a");
+    site.href = workshop.url;
+    site.textContent = "Workshop ↗";
+    links.append(site);
+    (workshop.sharedTasks || []).forEach((sharedTask) => {
+      const task = document.createElement("a");
+      task.href = sharedTask.url;
+      task.textContent = `${sharedTask.label} ↗`;
+      links.append(task);
+    });
+    event.append(info, links);
+    events.append(event);
   });
-  row.append(year, info, links);
+
+  row.append(year, events);
   list.append(row);
 });
 
