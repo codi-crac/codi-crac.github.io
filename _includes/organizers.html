@@ -1,0 +1,12 @@
+<div class="organizer-grid">
+  {% for organizer in page.organizers %}
+    <article class="organizer-card">
+      <a class="organizer-photo-link" href="{{ organizer.website }}" target="_blank" rel="noopener noreferrer" aria-label="Visit {{ organizer.name }}'s website">
+        <img class="organizer-photo" src="{{ organizer.photo | relative_url }}" alt="{{ organizer.name }}" loading="lazy" />
+      </a>
+      <h3>{{ organizer.name }}</h3>
+      <p>{{ organizer.affiliation }}</p>
+      <a class="organizer-link" href="{{ organizer.website }}" target="_blank" rel="noopener noreferrer">Website <span aria-hidden="true">↗</span></a>
+    </article>
+  {% endfor %}
+</div>

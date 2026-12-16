@@ -7,6 +7,47 @@ subtitle: "Computational Approaches to Discourse, Context and Document-Level Inf
 venue: "ACL"
 date: "To be announced"
 location: "Kyoto, Japan"
+organizers:
+  - name: "Maciej Ogrodniczuk"
+    affiliation: "Polish Academy of Sciences"
+    website: "https://zil.ipipan.waw.pl/MaciejOgrodniczuk"
+    photo: "/2027/assets/organizers/maciej-ogrodniczuk.jpg"
+  - name: "Michal Novák"
+    affiliation: "Charles University"
+    website: "https://ufal.mff.cuni.cz/michal-novak"
+    photo: "/2027/assets/organizers/michal-novak.jpg"
+  - name: "Amir Zeldes"
+    affiliation: "Georgetown University"
+    website: "https://gucorpling.org/amir/"
+    photo: "/2027/assets/organizers/amir-zeldes.jpg"
+  - name: "Chuyuan Li"
+    affiliation: "CNRS, University of Grenoble Alpes"
+    website: "https://chuyuanli.github.io/"
+    photo: "/2027/assets/organizers/chuyuan-li.jpg"
+  - name: "Chloé Braud"
+    affiliation: "CNRS, IRIT"
+    website: "https://www.irit.fr/~Chloe.Braud/"
+    photo: "/2027/assets/organizers/chloe-braud.jpg"
+  - name: "Sharid Loáiciga"
+    affiliation: "University of Gothenburg"
+    website: "https://sharidloaiciga.github.io/"
+    photo: "/2027/assets/organizers/sharid-loaiciga.jpg"
+  - name: "Christian Hardmeier"
+    affiliation: "IT University of Copenhagen and Uppsala University"
+    website: "https://christianhardmeier.rax.ch/"
+    photo: "/2027/assets/organizers/christian-hardmeier.jpg"
+  - name: "Michael Strube"
+    affiliation: "Heidelberg Institute for Theoretical Studies"
+    website: "http://michael.kimstrube.de/"
+    photo: "/2027/assets/organizers/michael-strube.jpg"
+  - name: "Vincent Ng"
+    affiliation: "University of Texas at Dallas"
+    website: "https://personal.utdallas.edu/~vince/"
+    photo: "/2027/assets/organizers/vincent-ng.jpg"
+  - name: "Massimo Poesio"
+    affiliation: "Queen Mary University of London"
+    website: "https://sites.google.com/view/massimo-poesio"
+    photo: "/2027/assets/organizers/massimo-poesio.jpg"
 ---
 
 ## News
@@ -70,7 +111,7 @@ To be announced.
 
 ## Organizers
 
-
+{% include organizers.html %}
 
 ## Contact
 
