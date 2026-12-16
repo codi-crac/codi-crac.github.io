@@ -125,6 +125,11 @@ To be announced.
 {% include organizers.html %}
 
 
+## Contact
+
+For workshop questions and announcements, contact the organizing committee at [codi-crac-workshop@googlegroups.com](mailto:codi-crac-workshop@googlegroups.com).
+
+
 ## Sponsor
 
 <div class="sponsor-card">
@@ -133,8 +138,4 @@ To be announced.
   </a>
   <p>Sponsor <a href="https://www.h-its.org/">Heidelberg Institute for Theoretical Studies (HITS)</a>, for supporting the Student D&amp;I Grant.</p>
 </div>
-
-## Contact
-
-For workshop questions and announcements, contact the organizing committee at [codi-crac-workshop@googlegroups.com](mailto:codi-crac-workshop@googlegroups.com).
 
