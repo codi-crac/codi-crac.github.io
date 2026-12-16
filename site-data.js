@@ -5,7 +5,7 @@ window.SITE_DATA = {
   tagline: "Advancing discourse, context, reference, anaphora, and coreference research.",
   eyebrow: "A joint workshop series for discourse-level NLP",
   heroTitle: "Discourse, context,<br>and reference.",
-  intro: "CODI–CRAC brings together researchers working on discourse, document-level inference, reference, anaphora, and coreference.",
+  intro: "CODI–CRAC brings together researchers working on discourse, document-level inference, reasoning, anaphora, and coreference.",
   description: [
     "The CODI workshop has provided a platform for a broad range of discourse-level research, while CRAC has been a primary venue for computational work on reference, anaphora, and coreference.",
     "Together, CODI–CRAC fosters exchange across these complementary communities, with a focus on new methods, suitable datasets, robust evaluation, and shared tasks."
