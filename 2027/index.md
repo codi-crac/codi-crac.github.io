@@ -24,7 +24,7 @@ organizers:
     affiliation: "CNRS, University of Grenoble Alpes"
     website: "https://chuyuanli.github.io/"
     photo: "/2027/assets/organizers/chuyuan-li.jpg"
-- name: "Sharid Loáiciga"
+  - name: "Sharid Loáiciga"
     affiliation: "University of Gothenburg"
     website: "https://sharidloaiciga.github.io/"
     photo: "/2027/assets/organizers/sharid-loaiciga.jpg"
